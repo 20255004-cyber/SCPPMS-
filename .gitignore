@@ -1,0 +1,9 @@
+*.exe
+*.o
+*.obj
+*.out
+/build/
+/generated/qr_codes/*
+!generated/qr_codes/.gitkeep
+database/*.db
+database/*.db-journal
