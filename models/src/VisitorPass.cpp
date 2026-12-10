@@ -48,10 +48,29 @@ std::string VisitorPass::formatId(int number) {
 }
 
 bool VisitorPass::isValidDateFormat(const std::string& d) {
-    if (d.size() != 10 || d[4] != '-' || d[7] != '-') return false;
-    for (int i : {0, 1, 2, 3, 5, 6, 8, 9})
-        if (!std::isdigit(static_cast<unsigned char>(d[i]))) return false;
+    if (d.size() != 10 || d[4] != '-' || d[7] != '-')
+        return false;
+
+    for (int i : {0, 1, 2, 3, 5, 6, 8, 9}) {
+        if (!std::isdigit(static_cast<unsigned char>(d[i])))
+            return false;
+    }
+
+    int year = std::stoi(d.substr(0, 4));
     int month = std::stoi(d.substr(5, 2));
     int day = std::stoi(d.substr(8, 2));
-    return month >= 1 && month <= 12 && day >= 1 && day <= 31;
+
+    if (month < 1 || month > 12 || day < 1)
+        return false;
+
+    int days[] = {31, 28, 31, 30, 31, 30,
+                  31, 31, 30, 31, 30, 31};
+
+    bool leapYear = (year % 400 == 0) ||
+                    (year % 4 == 0 && year % 100 != 0);
+
+    if (leapYear)
+        days[1] = 29;
+
+    return day <= days[month - 1];
 }
