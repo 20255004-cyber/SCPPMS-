@@ -1,4 +1,4 @@
-#include "../include/VisitorPass.h"
+#include "VisitorPass.h"
 #include <cctype>
 
 VisitorPass::VisitorPass(const std::string& passId, const std::string& visitorId,
