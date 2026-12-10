@@ -1,5 +1,6 @@
 #include "VisitorPass.h"
 #include <cctype>
+#include <initializer_list>
 
 VisitorPass::VisitorPass(const std::string& passId, const std::string& visitorId,
                          const std::string& plateNumber, const std::string& zoneId,
