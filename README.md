@@ -42,7 +42,7 @@ SCPPMS/
 │   │   ├── Student.h
 │   │   ├── User.h
 │   │   ├── Vehicle.h
-│       ├── Violation.h
+│   │   ├── Violation.h
 │   │   ├── Payment.h
 │   │   ├── Visitor.h
 │   │   └── VisitorPass.h
@@ -58,7 +58,7 @@ SCPPMS/
 │       ├── User.cpp
 │       ├── Vehicle.cpp
 │       ├── Violation.cpp
-│   │   ├── Payment.cpp
+│       ├── Payment.cpp
 │       ├── Visitor.cpp
 │       └── VisitorPass.cpp
 │
