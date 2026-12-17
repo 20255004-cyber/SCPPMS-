@@ -56,4 +56,3 @@ Unit tests are located in `tests/test_enforcement.cpp` using the `doctest` frame
 ## Third-Party Libraries
 - **SQLite3** (Public Domain)
 - **QR Code Generator library (C++)** by Project Nayuki (MIT License)
--
