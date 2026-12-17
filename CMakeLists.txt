@@ -24,8 +24,6 @@ target_include_directories(SCPPMS PRIVATE
     libs/sqlite
 )
 
-if(WIN32)
-    target_link_libraries(SCPPMS PRIVATE)
-else()
+if(UNIX AND NOT APPLE)
     target_link_libraries(SCPPMS PRIVATE pthread dl)
 endif()
