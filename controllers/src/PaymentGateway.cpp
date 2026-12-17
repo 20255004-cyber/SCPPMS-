@@ -1,5 +1,5 @@
 #include "PaymentGateway.h"
-
+#include "Permit.h"
 #include "DateUtils.h"
 #include "QRCodeGenerator.h"
 #include "StringUtils.h"
