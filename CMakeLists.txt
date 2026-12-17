@@ -9,6 +9,7 @@ file(GLOB_RECURSE PROJECT_SOURCES CONFIGURE_DEPENDS
     "controllers/src/*.cpp"
     "models/src/*.cpp"
     "views/src/*.cpp"
+    "libs/qrcode/*.cpp"
 )
 
 add_executable(SCPPMS
@@ -22,6 +23,7 @@ target_include_directories(SCPPMS PRIVATE
     models/include
     views/include
     libs/sqlite
+    libs/qrcode
 )
 
 if(UNIX AND NOT APPLE)
