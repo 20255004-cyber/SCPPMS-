@@ -1,5 +1,5 @@
 #include "ParkingAuthorization.h"
-
+#include "Permit.h"
 #include "DateUtils.h"
 #include "StringUtils.h"
 
