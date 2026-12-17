@@ -1,10 +1,5 @@
 # Campus Parking System
 
-Starter directory structure for the campus parking system. Model, controller, and view files are placeholders ready for implementation. SQLite and QR code libraries are not bundled; add the upstream library files under `libs/` when needed. The Android app directories are reserved for Phase 5.
-
-## Build
-
-Compile `main.cpp` with a C++ compiler (for example, `g++ -std=c++17 main.cpp -o campus-parking`).
 
 
 
@@ -47,7 +42,8 @@ SCPPMS/
 │   │   ├── Student.h
 │   │   ├── User.h
 │   │   ├── Vehicle.h
-│   │   ├── Violation.h
+│       ├── Violation.h
+│   │   ├── Payment.h
 │   │   ├── Visitor.h
 │   │   └── VisitorPass.h
 │   └── src/
@@ -62,6 +58,7 @@ SCPPMS/
 │       ├── User.cpp
 │       ├── Vehicle.cpp
 │       ├── Violation.cpp
+│   │   ├── Payment.cpp
 │       ├── Visitor.cpp
 │       └── VisitorPass.cpp
 │
@@ -87,4 +84,3 @@ SCPPMS/
         ├── README.md
         ├── sqlite3.c
         └── sqlite3.h
-```[cite: 1]
